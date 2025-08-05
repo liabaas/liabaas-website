@@ -1,0 +1,9 @@
+
+body { font-family: Arial, sans-serif; margin:0; padding:0; }
+header { background:#f4f4f4; padding:10px; text-align:center; }
+.logo { font-family:'Edwardian Script ITC', cursive; font-size:36px; }
+nav ul { list-style:none; padding:0; }
+nav li { display:inline; margin:0 10px; }
+.footer, footer { background:#eaeaea; padding:10px; text-align:center; }
+.slogan { font-style:italic; }
+section { padding:20px; }
